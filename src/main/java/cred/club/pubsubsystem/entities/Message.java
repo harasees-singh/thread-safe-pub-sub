@@ -9,7 +9,7 @@ public class Message {
     private final String payload;
     private final Instant timestamp;
 
-    public Message(String payload, Instant timestamp) {
+    public Message(String payload) {
         this.payload = payload;
         this.timestamp = Instant.now();
     }
